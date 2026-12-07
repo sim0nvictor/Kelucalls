@@ -136,7 +136,7 @@ export function SearchBox({ onNavigate }: { onNavigate?: () => void; mobile?: bo
               {channels.map((ch) => (
                 <Link
                   key={ch.id}
-                  href={`/channel/${ch.slug}`}
+                  href={`/channels/${ch.slug}`}
                   onClick={() => { setOpen(false); setQuery(""); onNavigate?.(); }}
                   className="flex items-center justify-between px-3 py-2.5 text-sm hover:bg-white/5 transition-colors"
                 >
